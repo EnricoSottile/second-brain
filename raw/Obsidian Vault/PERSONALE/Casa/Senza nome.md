@@ -1,0 +1,5 @@
+- c'è concessione edilizia o comunque è a norma per acquisto come prima casa / tasse 2% invece di 9%
+- telefono arriva li vicino al max lo tira il comune o l enel o chi per loro
+- aperture (bisogna chiedere al vicino il permesso scritto)
+- ogni altra difformità è stata sanata, ecc
+- 

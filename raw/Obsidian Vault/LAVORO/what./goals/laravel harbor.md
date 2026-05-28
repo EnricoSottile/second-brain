@@ -1,0 +1,19 @@
+
+per il momento provata soluzione custom con docker / nginx per capire meglio come funziona
+
+
+- nginx prende nome da subdomain usando pattern regexp e lo usa come variabile per trovare la cartella corretta
+- nel mio file hosts la *.domain.com non funziona, ma forse nel registrar si (DA TESTARE)
+- altro problema realistico è l'auto creazione di accessori redis, scheduler, etc che puntano correttamente a current/public, ma forse harbor se ne occupa?
+TODO test creazione in forge, funzionamento reale
+
+
+
+site id: 2423237
+server id: 749655
+
+
+
+api token
+
+eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJhdWQiOiIxIiwianRpIjoiYmJjZDZlOWYyYjIyMjgyYWJlYjVlNjc1MjYyOTkwY2ZhNzI5ZTU1N2M4YmM5YTE3MmMxZjEyYTBjNjhkM2Q3NjJkMjIyYTRkMDRjNjlhYTMiLCJpYXQiOjE3MjIyNjY5NjEuNTY1NjMxLCJuYmYiOjE3MjIyNjY5NjEuNTY1NjM0LCJleHAiOjIwMzc3OTk3NjEuNTYzNDEsInN1YiI6IjE5NTIiLCJzY29wZXMiOltdfQ.PdrzKf77t7qXeq9FWYACRs10hTLFTGN07gZXRQhS3DPl1mnfLdOs1Fs3OlSrD0XYKVa4WtohVe9DGGwRAuA0lfMCrVftf48EzcIi25-FrwzwJwVaw0anuSyfkjmU4XVB7Og4y68QbRqWPkmtzh-kdaPtErA6iORxFI36WzFRiIxWat00GCVRFxLR0h-msfX3oGkncEvWGF9P23fvjWyNoaItLUVJQ47pr6_8WfWP41MtlYYxASalxGzxUlFNT5tOz-OBJvK__NNUjreLKPNUemRcSyHeN1DTkPa5_F-ZRLZr82Sd4GoFQRAeBRlJgYSFgxheF4WZmeRu5wuQcdkuwlw_rijvtDdyH_6n303qCkS5XLw449i1zOkQ6bKT5niCaz5aURI4P0qDy08_pYWgOIyYMN-mTMUtMgI_ucLYVc1AGv2N54Uzc18-nFtMAInYZNADDY3KntsHjaATBrLmKgXE8FzvjJ5wfqlAy8IF9mt1jWSnGNCOssQgCSzQXDyczmFbG3L4QAZA-Ecw-ikOy-wHk75nn8rzg1Xvf3Ge8LRCQ578ijjVSR0PlXBggVC0TUVuH4tB08g0zSJDYLAD2NPfasaiD67WaI8S-XxzeTBPTpl2E1MronIVr7hJQwtmjDpkC5aGiV1mUDMlF9Dq6o91I1QxiqkqTb5kI6KtfAw

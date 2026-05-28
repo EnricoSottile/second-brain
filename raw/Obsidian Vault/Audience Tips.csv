@@ -1,0 +1,140 @@
+Share with us the best AI tip you’ve found effective
+"check, check and double check"
+Using Prompt Engineering
+"lol, im here to learn from you guys :-)
+i've asked this from claude. Apparently if I want more control, i need to break down my requests to small chunks"
+Treat AI like an assistant or a pair programmer
+"I split my workflow into 3 core components, Research, Plan, Execute. I try to give the models as much Context as possible."
+Can't recall one
+Code Generation for Particular Situation
+give context
+Using openhads for deployment
+Provide the AI links to official docs and tell it to use the existing code as a reference.
+Set proper Context to get better results and output from AI editors and go for a proper Model if you need more solid output ( like reasoning models) 
+Be precise as possible. Add much context as possible.
+"Go slow, task by task, think of it as talking and working with a child"
+Commit often
+"Share as much context as you can, pieces of code if possible no matter the language "
+"Provide as much context as possible.
+And guide it onto what you need, lest it ends up rewriting large parts of your code and introducing unnecessary bugs.
+Go through what it has written, you might have to refactor it and make it simpler."
+"First, decide what you want in details, then start to prompt"
+Clearing context seems to help more than hurt. Fresh chats are usually more effective with less baggage.
+"including ""use as little code as possible approach"" in the prompt. Avoids writing useless large amounts of code."
+Give only one or two tasks to an agent at one time. 
+"Use it for debugging and trying to understand my mistakes, errors in order to improve"
+Always give AI context to work with
+"Small tasks, giving examples, giving context to what I want to do"
+"solve elastic logs errors, help me to improve a bash file. Get an answer before to wait a forum."
+"Tell the AI ""who"" it is supposed to be. If it should be an expert in a specific field, a tutor, a friend, a co-worker and so on."
+"always check the work AI has done. give enough details for AI to test the work. However, there will be halluncinations and inaccurate code. Therefore, you'd need to plan out your testing. "
+feed it with enough knowledge base before prompting 
+Test every tool that your hear from.
+Have AI ask you questions about the topic you're wanting to chat about so that it gains understanding from you rather than you telling it what you want.
+Explore new languages that you never thought possible before. Paste existing code snippets and convert from Vue to React and ask Chat GPT to comment. Upskilling has become much easier.
+.md file fror copilot instructions
+Clear prompts and instructions without as much context as possible.
+"Start small, iterate on it. Don't give it all context immediately."
+using for short tasks and concise questions/requirements
+"- Start a new session often. 
+- Be extremely specific in the prompt
+- Tell the agent it should run a check of its generated code before showing the answer to me, then asking the agent if it thinks it made a mistake"
+"AI is still learning from us (not sure how it works behind scenes tho), so if there is any error in the code, still better to tell them what they did wrong, so that they don't repeat the same mistake in the future"
+provide examples
+"Be paid chatgpt member, upload documentation, get summary with potential questions and answers you may get from audience/interviewer etc."
+"When asking, make sure to provide which file or code you are working and be specific in giving inputs."
+Just started my journey with AI
+Verify everything it responds
+"Preconfiguring agents to follow your way of implementation, methodologies, concepts."
+What I found most effective is to iterate with small tasks. This effectively reduced the amount of hallucination in generated code.
+"Use the concept of ""step by step"" in prompting"
+AI is the best tool to learn AI. 
+Giving context is the best
+"Just be patient and keep improving the context input. The better AI understands your situation, the better it gives the result. "
+to really clarity my intent at abstract business logic level to greatest details before asking AI to generate code for me
+"When it comes to develop a new feature, use examples of how I would like the output to look like as context to have better results. "
+Add examples of good and bad output in the prompt
+Give the AI agent link to the documentation for whatever library you are using (although I think there are better ways to do this)
+Breaking tasks down into smaller steps might help.
+I'm a beginner developer and haven't used AI enough for dev yet to offer any tips.
+"use ""rules"" files"
+"asking the LLM 3 times before it's gonna spit out the output, whether it's ULTRASURE (yes, caps matters) about what it's gonna print."
+"Code generation should be limited to up to 50 lines of code 
+Refactoring should be limited to 300 lines of code to work on"
+I have none
+Prompting is the key
+Don't overdo it. Sometimes it's easier without.
+"Do not save explanation and be lazy, give all the context u can, plus add who you are thinking of as"
+the more on point the prompt is the less overhead code is generated
+Keep asking to get better results
+"Memoisation, probably, but mostly it's been helpful familiarising ne with new tools."
+Set up very clear rules. 
+Create a persona with all the relevant reusable information for each domain you are working in. Use blunt answers.  
+"I still think it's more effective for me if I give it almost atomic tasks, and also ask it to give me an implementation plan and it's rationale before doing any code changes"
+"We need to ask questions in proper AI language. On my end, I have stuck with the question for some time. that I have discussed the simple English with AI and gotten proper AI comments using AI and updated any needed changes. that case work more efficiently, the ai. "
+Start with Clear Objectives
+Be nice to it
+Make AI imitate a certain person to make the result more accurate. Eg. ask it what variables to use if it were the senior developer adopting best practice in react
+Use small steps to do the things
+"Give plenty of context, the purpose of the task, acceptance criteria and always double-check the answer."
+Learn how to write good configuration and prompts and refine it to get better results.
+"Setup the right rules, be upfront, provide enough context. Always use positive statements, avoid using ""do not do this, avoid this"", that make the AI use it."
+Generate a markdown file with an outline / overview of how to develop before getting into the real coding job.
+"Use a rules file (i.e., .cursorrules) to make your code more consistent and match your coding style.
+commit your current code before having AI make changes, so it's easy to back out if you don't like your changes.
+Always ask ""What other changes should be made to this code"" because the agent does not always crate complete code.
+Use AI to generate the prompt for your code change."
+AI recommendations and reasoning when dealing with python/js package dependencies and obsolete/unmaintained packages
+Not one as yet!
+Deep Seek
+"Being Exact;
+Knowing words;
+Knowing Maths and Logic;"
+"Use it to get answers and results, and compare with other results and search results to confirm everything together."
+"inline suggestions/autocompletions work awesome with detailed pseudocode comments
+task splitting into detailed markdown files with expensive models -> then implement with cheaper ones"
+"It is hard to craft a really good prompt. The same applies to all AI, from ChatGPT to Midjourney."
+"simple clear prompts, the more context the better"
+"think through the problem completely end to end before reaching out to AI. Otherwise, once u start quickly then AI starts to throw the code and we are just following and not really thinking anything ourselves. It is like it is directing u, throwing ideas/process/approach without even letting u think about the problem.
+I am seriously concerned that we will become hypnotized by robots programming itself and become robots/slaves ourselves in the future then if we don't hold on to our power or control or wisdom "
+"Lay out what I want, then ask for a plan to accomplish it with more than one solution, listing the pros and cons of each."
+"Write prompts as a list of instructions, avoid filler words.
+After a prompt for code generation, ask if the AI requires more information in order to be accurate."
+"Removing components that you already identified as removable, i ask claude to create the ticket by itself with linear MCp and the commit and PR for me."
+"Generation of PRDs before working on feature
+Creation of Task list
+Use of RAG
+Automate your workflows"
+i'm still learning it's possibilities
+"build your own custom GPTs, give them as much context as possible and a job description. then, open a new general chatGPT chat and invite your custom GPTs (via @) one after another into your chat to fulfill specialized tasks or answer questions in your discussion."
+Ride the wave
+Be extremely explicit in your prompts for better results.
+"Don't just copy and paste the results, solutions can be unreliable and unlike stackoverflow are not moderated by humans."
+"GitHub Co-pilot plugin agent mode is useful, especially for writing unit tests (vitest) "
+"AI is friend, way for endless possibilities."
+"Write very precise prompts. Break the task down into small steps like you would do when writing by hand. Don't let AI write code immediately but let it give you two or three possible solutions with explanations and then you decide which solution to choose. Let AI explain the code if is doing something that is new to you so learn something on the way (nobody knows everything). Don't trust AI to do everything right. Always check, do not just apply. "
+"It’s not about one AI workflow to rule them all. I think it will be about experimenting a lot a getting the know-how of what works for which scenarios. Then, as we do with FE tools/libs/..., we should be able to choose the best tool (in this case, an AI workflow) for the job. One thing I’m worried about, though, is how long-lasting this know-how will be with trends changing with each new model/tool released."
+Do research on most suitable solutions for given problem in external service like perplexity. Use existing working examples. Provide it as context to AI to make TODO list and planing better witch is curcial. Be very precise about tech stack and preferred versions
+"Use critical thinking on every response given to avoid misunderstandings and always verify sources if given, and do extra research about the topic you are working on."
+Use first ask methods and documentation method before diving into coding session with ai. Provide that conversation/doc which is much more refined when you start coding with AI.
+always analyze the answer because it may contain some huge errors or mistakes in understanding your prompt
+"Create a context file on the project , can bring more accuracy on AI assistant"
+"Use AI primarily for repetitive tasks, and always review the suggested changes carefully don’t accept them blindly."
+Using MCPs
+"Providing accurate and fine-grained details about the planned implementation as well as reminding the assistant how a certain piece of code should fit into the architecture of an codebase help me in getting good results. 
+""Do the thinking (potentially brainstorming and formalising with AI) and then offload the tedious writing to the assistant."""
+"When prompting use language structure that matches what you are wanting to do.
+If you are wanting code generation, then prompt with command like sentence structure (Make me a Vue component). If you are asking about a part of a codebase or wanting something explained use a more question like sentence structure (What is the difference between the Options and Composition API style in Vue?)"
+"Give the ai some information on how to behave before your query. Don't just ask ""How can I test this code"".  Start with ""You are an staff level engineer who specialize in writing efficient unit testing and are able to write more robust tests.."" or something like that.  When you pre-game the ai, and then ask your question I find that the results are more accurate especially when you then follow up with context.  Describing how the AI should behave, has been a game changer for me."
+"Be as precise as possible in your questions and allowing the AI to get access to your whole project helps the AI to suggest you some great improvements. Generally, asking AI chat is not useful."
+"1. Have a discussion with AI about what you want to achieve. Start broad, then get more specific. Be clear that you do not want it to write any code (yet). ""Discuss first"".
+2. Ask AI to write a ""detailed plan of action"" in markdown based on your discussion.
+3. Ask AI to implement it. Keep an eye on it and feel free to interrupt if it does stupid stuff. N.B. It would be nice to have the AI make an audible tone when it needs your attention (none I've tried do this yet).
+4. Make the most of ""memories"""
+trhe magic prompt
+Have a template to help build prompts for recurring tasks
+just be specific and concise to have a desired output
+I always include code base as context and then in a-prompt include specific files/folders that I want to create new feature/refactor
+claude bcz it keep tacking the user.
+"If you don't get a good answer, continue asking more specific questions."
+The capacity to create New content and study guidelines for any subject.

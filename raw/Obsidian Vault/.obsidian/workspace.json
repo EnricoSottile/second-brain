@@ -1,0 +1,220 @@
+{
+  "main": {
+    "id": "58c5faadce4723e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "047ea9f85a654664",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cf09a909e9d8e74c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista grafo"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cdfbae5ab680e8f5",
+    "type": "split",
+    "children": [
+      {
+        "id": "1abba3dbf97e0102",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1de763ef456fe39a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Esplora risorse"
+            }
+          },
+          {
+            "id": "a3a0638cb2dd070c",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "estate",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Ricerca"
+            }
+          },
+          {
+            "id": "1f495a14538c696f",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Segnalibri"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 512.5
+  },
+  "right": {
+    "id": "dbd62daa5e096481",
+    "type": "split",
+    "children": [
+      {
+        "id": "06aad6cc7b0cef9d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b2f8df61c4863697",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "LAVORO/what./metroboutique/Emarsys/Older code assessment and migration.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Riferimenti a Older code assessment and migration"
+            }
+          },
+          {
+            "id": "fe06c4cc25826eca",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "LAVORO/what./metroboutique/Emarsys/Older code assessment and migration.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Collegamenti in uscita da Older code assessment and migration"
+            }
+          },
+          {
+            "id": "dae9c9c42c5885ed",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etichette"
+            }
+          },
+          {
+            "id": "11b2a71534eec950",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "what./ASA/sso.md"
+              },
+              "icon": "lucide-list",
+              "title": "Struttura di sso"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Crea nuova Base": false,
+      "switcher:Apri selezione rapida": false,
+      "graph:Apri vista grafo": false,
+      "canvas:Crea nuova lavagna": false,
+      "daily-notes:Apri nota del giorno": false,
+      "templates:Inserisci modello": false,
+      "command-palette:Apri riquadro comandi": false
+    }
+  },
+  "active": "cf09a909e9d8e74c",
+  "lastOpenFiles": [
+    "Fare-Soldi-dai-Tuoi-Soldi-v3-Goat-Money.pdf.md",
+    "Senza nome 4.canvas",
+    "2 - levels of use.png",
+    "1 - use cases.png",
+    "Senza nome 3.canvas",
+    "Senza nome 2.canvas",
+    "Senza nome 5.base",
+    "Fare-Soldi-dai-Tuoi-Soldi-v3-Goat-Money.pdf",
+    "095923_43cbd9931b024a54a0eef3e5068bcaa2~mv2.png copia.jpg",
+    "2025-06-12.md",
+    "2025-08-19.md",
+    "2025-12-17.md",
+    "General.md",
+    "Screenshot 2024-05-01 alle 17.15.13.png",
+    "Screenshot 2024-10-14 alle 22.18.42.png",
+    "Screenshot 2025-02-14 alle 10.45.12.png",
+    "Screenshot 2025-03-17 alle 14.43.14.png",
+    "Screenshot 2025-04-02 alle 10.44.30.png",
+    "Screenshot 2025-04-02 alle 10.49.34.png",
+    "Screenshot 2025-07-31 alle 11.50.49.png",
+    "PERSONALE/Casa/Senza nome.md",
+    "PERSONALE/Relazione/Senza nome.md",
+    "PERSONALE/immobiliare/asta colico luna e sole.md",
+    "PERSONALE/immobiliare/asta/mini webinar leone real estate.md",
+    "LAVORO/what./metroboutique/Migration part 2.md",
+    "LAVORO/what./metroboutique/ORDERS.md",
+    "LAVORO/what./metroboutique/Newsletter/TODO.md",
+    "LAVORO/what./metroboutique/Emarsys/users duplicate fix.md",
+    "LAVORO/what./metroboutique/akeneo/translation.md",
+    "LAVORO/what./lunch and learn/networking hack L&L/Never eat alone.md",
+    "LAVORO/what./DOBI/Sync meeting.md",
+    "LAVORO/what./deecee/TODO.md",
+    "LAVORO/what./deecee/scopes.md",
+    "LAVORO/what./ASA/SSO/SSO testing results - launchlist.md",
+    "LAVORO/what./ASA/Combined profile.md",
+    "LAVORO/what./ASA/ASA profiles upgrades flows.md",
+    "LAVORO/what./ASA/todo.md",
+    "LAVORO/what./controlling/goals.md",
+    "LAVORO/what./ASA/SSO/SSO scratchpad.md",
+    "LAVORO/what./ASA/SSO/SSO investigation summary.md",
+    "LAVORO/what./ASA/SSO/SSO Documentation.md",
+    "Senza nome.base",
+    "Senza nome 3.base",
+    "Senza nome 11.base",
+    "Senza nome 1.base",
+    "Senza nome 6.base",
+    "Senza nome 4.base",
+    "Senza nome 1.canvas",
+    "LAVORO/Altro",
+    "LAVORO/what./next/material",
+    "Senza nome.canvas"
+  ]
+}
